@@ -11,7 +11,7 @@ pdflatex -interaction=nonstopmode -halt-on-error Coevaluacion_2026-11-26.tex
 pdflatex -interaction=nonstopmode -halt-on-error Coevaluacion_2026-11-26.tex
 ```
 
-La compilación genera `Coevaluacion_2026-11-26.pdf`. Las fotos de las hojas de campo se guardan en `hojas_campo/`.
+La compilación genera `Coevaluacion_2026-11-26.pdf`. Los apuntes de campo en formato de texto se guardan en `hojas_campo/`.
 
 ## Nota sobre la autoría
 
