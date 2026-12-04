@@ -1,0 +1,19 @@
+GRUPO MQTT- Mensajes Publish / Subscribe  8:52 am a 9:33 am
+Mario Zambrano
+Muestra la arquitectura del sistema, como está construido y plantea un problema, una necesidad, está explicando PUB/SUB donde un publicador publica un evento broker y eso va hacia 3 suscriptores, suscriptor 1, 2 y 3.
+ahora está mostrando un ejercicio práctico, no se entiende mucho lo que explica, solo veo que muestra una terminal y está hablando pero no muestra de que parte está explicando claramente, al menos es lo que percibo yo, pero no comprendo.
+ahora está explicando la evolución de su PFC orientada a eventos, ahora explica y muestra su código en IntellijIDEA, aquí si lo está explicando más claro, explica partes del código y muestra que hace. ahora está mostrando que hace el broker si se cae o deja de funcionar, o que ocurre cuando un componente falla. SE NOTA MUCHA LECTURA.
+explica que pub y sub ayuda a separar la lógica en las acciones que ejecutan eventos.
+
+Manotoa Carlos
+Empieza explicando que es TCP/IP ahora está explicando como funciona MQTT ya aplicado a su PFC, donde muestra que tiene una conexión creada simulando el backend de su aplicación
+muestra que a pesar de que envió un mensaje, notificación cuandpo el servidor estaba caído, aún así al recuperarse la conexión del servidor, este se envía de todas formas y se recibe.
+
+Nixon Piguave
+Empieza explicando JMS /N Jakartaa Messaging arquitectura explica como funciona y para que nos sirve esto, la ventajas que tiene.
+ahora muestra un ejercicio práctico donde tiene 3 terminales, explica que pasa si se corta la comunicación en su sistema, como lo resolvería, da una buena solución al caso
+muy buena su explicación sobre el tema, la práctica quedó clara.
+
+Jhon Silva
+empieza explicando el protocolo AMQP y RabbitMQ, muestra una arquitectura y contexto de lo que es su sistema, de como se registran las notificaciones sin un intermediario, y muestra una solución para este caso, explica que el broker si no recibe la solicitud, no borra el mensaje si no que lo mantiene, ahora explica una comparación entre MQTT, JMS Y AMQP, explica la naturaleza, modelo, entrega, encaje en el SSDC de cada uno, dice que funciona bien con Spring BOOt, dice que no depende si el servidor se lo hizo en JAVA o se hizo en Python, ya que el broker está diseñado para trabajar en cualquier componente, recomienda AMQP en el sistema, pq dice que para los eventos no se necesitan una respuesta inmediata como en los correos y notificaciones, Tambien muestra un incidente real de Google Cloud- 2 de junio del 2019 y como usaban herramientas de depuración en la misma red, si se caía el sistema fallaba lo demás.
+ahora va a la parte de la práctica donde muestra como el broker de RabbitMQ retiene el mensaje sin importar que el servidor esté caído,

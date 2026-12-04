@@ -1,0 +1,22 @@
+GRUPO EJPZ:  ESPAÑA KENNY, JARAMILLO JEREMY, PACA LUIS, ZAMBRANO HEINER tema: WEBSOCKET, TCP, UDP :  8:15 am a 8:43 am
+
+ESPAÑA: EMPIEZA A EXPLICAR UN CONTEXTO DE SU SISTEMA, EXPLICA PROTOCOLO TCP Y UDP, DICE QUE SON MODELOS DE LA CAPA DE TRANSPORTE,
+MUESTRA UN EJEMPLO DE TCP YA ORIENTADO A CONEXION Y UDP SIN CONEXIÓN, EXPLICA QUE UDP ES MÁS RÁPIDO Y QUE AL ENVIAR DATAGRAMAS NO SE CONFIRMA SI LLEGÓ, SE PUEDE PERDER Y NO PASA NADA.
+AHORA VA A EXPLICAR SOBRE WEB SOCKET QUE ES UN PROTOCOLO DE CAPA DE APLICACIÓN,
+AHORA VA A EMPEZAR CON LA PRÁCTICA,
+MJSTRAS DOS ARCHIVOS, demo_udp.js y demo_ws-js  da un ejemplo de que el cliente envía datos sin esperar comunicación con el servidor, pero con websocket
+en cambio espera un saludo inicial para empezar a enviar datos, muestra una web donde se visualiza que el servidor envía peticiones cada 5 segundos.
+ muestra además como el servidor envía y recibe información por medio de web sockets
+
+Jaramillo Jeremy
+explica la arquitectura del sistema donde se refleja que usa Angular para el front, y Springboot para el backend, muestra los roles y las funcionalidad que realiza sus sistema,
+Muestra las apis que tiene en su sistema, ahora muestra una comparación entre REST síncrono y Wen Socket (/ws-notificaciones), ahora va a explicar la práctica
+ahora está explicando código, está explicando rest, no creo que tenga mucho que ver con el tema, si es así es explicación innecesaria, caso contrario está bien.
+La práctica no fue tan buena, se explicó algo pero no me quedó tan claro, algo que considero en mi opinión malo.
+Zambrano Heiner: Está explicando transparencias de distribución como lo es Acceso Unificado, Ubicación oculta, Concurrencia Activa, Fallos Explícitos.
+Está explicando el teorema CAP aplicado a su PFC, ahora procederá a realizar la práctica.
+Empezó mostrando en una terminal un ejemplo del teorema cap, donde si se corta la comunicación, se bloquea cualquier intento de escritura para el usuario, ya que ellos preservan la consistencia, ya al recuperarse la comunicación se restablece el sistema al estado en el que estaba.
+
+Paca Luis:
+Explica tolerancias a fallas, explica lo que es Hearbeats PING/PONG que si recibes respondes, Aislamientos también lo explica, no profundizó tanto en la explicación
+ahora está haciendo una práctica en el que explica que pasa si el servidor se cae, muestra que se intenta recuperar la conexión en el servidor websocket con TCP, explica muy bien su parte práctica con ejemplo y todo, muestra también una comparación de su PFC frente a otra plataforma similar, explicando ventajas y desventajas.

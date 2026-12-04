@@ -1,0 +1,9 @@
+GRUPO LMRT - RPC  GRPC Y RMI
+Grupo Toaquiza, Mera, Loor
+Belinda: Explica un ejercicio ya listo, como funciona, que hace cada cosa, explica también algo de teoría, algo malo de la exposición es que habla un poco bajo, el código que muestra no se logra apreciar completamente ya que tiene poco Zoom. 
+
+Allison Mera: Explica teoría gRPC, como funciona y que hace, da una introducción de la práctica que hará, está explicando código de lo que preparó como práctica, está explicando que hace cada parte del código enfocado a su Proyecto fin de curso, aunque está explicando la práctica, no se entiende muy bien que quiere demostrar en la práctica. volvió a presentar la diapositiva, leyendo lo que muestra. Muestra un poco de criterio en como aplicar el teorema CAP o su extensión PACELC en su PFC.
+
+Eduardo Reinoso: empieza a explicar RMI, empieza a explicar teoría y lo que hace el RMI y como funciona, como se invoca, da sugerencias de como usarlo. ahora pasa a explicar un ejemplo que preparó sobre el tema, ahora paso a mostrar el código preparado para el ejemplo, donde explica que tiene un cliente, servidor y el conversor remoto, presenta un escenario hipotético de que pasaría si un escenario falla, que pasa si ocurre un problema, hace una comparación y da una lección sobre el caso hipotético dado, algo que es bueno ya que le da esa retroalimentación adicional de lo que debemos hacer.
+
+Byron Loor: Aún no ha expuesto. expone la siguiente clase

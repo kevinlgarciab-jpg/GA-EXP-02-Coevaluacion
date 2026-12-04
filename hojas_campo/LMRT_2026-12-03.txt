@@ -1,0 +1,7 @@
+9:35 am a 9:40 am
+Byron loor -  integrante pendiente de un grupo de la clase pasada
+el empieza explicando Llamadas bloqueantes y noo bloqueantes, donde cada modo que tiene necesita gestionar errores y retrasos.
+muestra un ejemplo sencillo de respuesta y timeout
+donde hay un cliente y servidor y como varía el tiempo de respuesta:
+Muestra que si un servicio B falla, A también va a fallar pq está esperando el dato de B, ahora pasó a explicar un ejemplo en base a su proyecto de fin de curso
+es un ejemplo simulado sobre su proyecto, donde muestra que tiene el timeout con un plazo de 3 segundos y ya, fue algo rápido.
