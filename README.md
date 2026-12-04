@@ -1,6 +1,6 @@
 # GA-EXP-02 · Coevaluación de exposiciones
 
-Aplicaciones Distribuidas (ISR-701), UTEQ. Sesión del 26 de noviembre de 2026.
+Aplicaciones Distribuidas (ISR-701), UTEQ. Sesiones del 26 de noviembre y 3 de diciembre de 2026.
 
 ## Compilación
 
