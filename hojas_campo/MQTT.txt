@@ -1,4 +1,5 @@
-GRUPO MQTT- Mensajes Publish / Subscribe  8:52 am a 9:33 am
+GRUPO MPSZ
+8:52 am a 9:33 am
 Mario Zambrano
 Muestra la arquitectura del sistema, como está construido y plantea un problema, una necesidad, está explicando PUB/SUB donde un publicador publica un evento broker y eso va hacia 3 suscriptores, suscriptor 1, 2 y 3.
 ahora está mostrando un ejercicio práctico, no se entiende mucho lo que explica, solo veo que muestra una terminal y está hablando pero no muestra de que parte está explicando claramente, al menos es lo que percibo yo, pero no comprendo.
